@@ -21,7 +21,7 @@ class State(Enum):
 
 @dataclass
 class GazeConfig:
-    grace_seconds: float = 0.50
+    grace_seconds: float = 0.1
     # Iris vertical ratio = (iris.y - top_lid.y) / (bottom_lid.y - top_lid.y).
     # Matches original repo: SMALLER ratio = looking down. Hysteresis: harder to
     # enter the down-state than to leave it, so we don't flicker on the boundary.

@@ -10,7 +10,7 @@ VIDEO_PATH = Path(__file__).parent / "assets" / "gut-genug.mov"
 
 
 # colors are BGR (OpenCV's convention), not RGB
-EYE_COLOR = (0, 140, 255)         # vivid orange (BGR)
+EYE_COLOR = (140, 50, 20)         # deep navy blue (BGR)
 BANNER_FILL = (60, 40, 25)        # deep charcoal-navy
 BANNER_ACCENT = (180, 200, 80)    # soft teal stripe
 
@@ -43,7 +43,7 @@ def draw_eye_boxes(frame, lm) -> None:
         s, c = 45, 12  # half-size, corner length
         for dx in (-s, s):
             for dy in (-s, s):
-                cv2.line(frame, (cx + dx, cy + dy), (cx + dx - c if dx > 0 else cx + dx + c, cy + dy), EYE_COLOR, 2)
+                cv2.line(frame, (cx + dx, cy + dy), (cx + dx - c if dx > 0 else cx + dx + c, cy + dy), EYE_COLOR, 5)
                 cv2.line(frame, (cx + dx, cy + dy), (cx + dx, cy + dy - c if dy > 0 else cy + dy + c), EYE_COLOR, 2)
 
 
